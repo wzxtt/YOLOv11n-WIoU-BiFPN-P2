@@ -1,0 +1,13 @@
+{
+  "model": "YOLOv11n+wiou",
+  "mode": "wiou",
+  "dataset": "kitti.yaml",
+  "epochs_completed": 94,
+  "best_epoch": 86,
+  "params": 2583712,
+  "precision": 0.8741495417598766,
+  "recall": 0.8346838171300471,
+  "map50": 0.883509469437721,
+  "map50_95": 0.6246044722100829,
+  "note": "Real run stopped at 94/100 epochs (user pause); metrics from best.pt (ep86) at conf=0.001 iou=0.6 max_det=300."
+}

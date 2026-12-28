@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "latency_ms_b1": 11.36,
+    "fps_b1": 88.1,
+    "throughput_b8_fps": 88.3,
+    "params": 2583712
+  },
+  "wiou": {
+    "latency_ms_b1": 10.88,
+    "fps_b1": 91.9,
+    "throughput_b8_fps": 95.8,
+    "params": 2583712
+  },
+  "wiou_bifpn": {
+    "latency_ms_b1": 11.65,
+    "fps_b1": 85.8,
+    "throughput_b8_fps": 96.6,
+    "params": 2583720
+  },
+  "wiou_bifpn_p2": {
+    "latency_ms_b1": 12.3,
+    "fps_b1": 81.3,
+    "throughput_b8_fps": 79.3,
+    "params": 2695584
+  }
+}

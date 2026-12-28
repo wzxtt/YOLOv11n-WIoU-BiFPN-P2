@@ -1,0 +1,11 @@
+{
+  "model": "YOLOv11n+wiou_bifpn_dcn",
+  "mode": "wiou_bifpn_dcn",
+  "dataset": "kitti.yaml",
+  "params": 2634399,
+  "precision": 0.8872610676830909,
+  "recall": 0.8367040371165841,
+  "map50": 0.9008472633645951,
+  "map50_95": 0.6367866406055027,
+  "note": "Real run, 100 epochs, best.pt by per-epoch val. DCNv2 in neck C3k2 (5 convs)."
+}
